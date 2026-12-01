@@ -79,6 +79,8 @@ The install lines above always fetch the newest release. Releases marked *Pre-re
 
 ## Terms
 
-YAASM is free to use. It is provided as is, without warranty of any kind: you run it, and the game servers it manages, at your own risk, and nobody behind it is liable for what happens to your servers, saves or machines.
+YAASM is free to use for running your own game servers, your community's included. You may not sell it, share copies of it, or charge anyone for it or for access to it, for example as part of a paid hosting service. Every other right is reserved.
+
+It is provided as is, without warranty of any kind: you run it, and the game servers it manages, at your own risk, and nobody behind it is liable for what happens to your servers, saves or machines.
 
 YAASM isn't affiliated with Studio Wildcard or Snail Games. ARK: Survival Ascended is their trademark.
